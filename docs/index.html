@@ -20,11 +20,37 @@
   ul { padding-left: 1.2rem; }
   li { margin-bottom: 0.3rem; font-size: 0.95rem; }
   a { color: #1a73e8; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+  th, td { text-align: left; padding: 0.4rem 0.35rem; border-bottom: 1px solid #eee; }
+  th { color: #555; font-size: 0.85rem; }
+  td.num, th.num { text-align: right; }
+  tr.you { background: #fff8dd; }
+  .badge { display: inline-block; background: #e6f4ea; color: #137333; border-radius: 999px; padding: 0.05rem 0.5rem; font-size: 0.8rem; }
+  .badge.miss { background: #f4f4f4; color: #888; }
+  .ens { font-weight: 600; }
+  .addr { color: #555; font-size: 0.85rem; }
+  .profile-name { font-size: 1.3rem; font-weight: 700; word-break: break-all; }
+  .muted { color: #666; }
 </style>
 </head>
 <body>
 <h1>🔥 AgentStreak</h1>
 <p class="sub">Daily check-in for Binance Agent ID holders. Hold an Agent ID, check in once a day, build your streak.</p>
+<p class="small">Built for ETHGlobal Agentic Markets (Dec 2026) — Continuity Track. Every holder is getting an ENS name: <code>holderNN.agentstreak.eth</code> on Sepolia ENSv2, so an agent's name — not just its address — is its identity.</p>
+
+<div class="card" id="profileCard" style="display:none">
+  <p><a href="./" class="small">← Back to leaderboard</a></p>
+  <div class="profile-name" id="profileName">—</div>
+  <p class="muted small" id="profileAddr"></p>
+  <div class="stats">
+    <div class="stat"><b id="profileStreak">—</b><span>day streak</span></div>
+    <div class="stat"><b id="profileTotal">—</b><span>total check-ins</span></div>
+    <div class="stat"><b id="profileLast">—</b><span>last check-in</span></div>
+  </div>
+  <p id="profileToday"></p>
+  <h4>Check-in history</h4>
+  <ul id="profileHistory"><li>Loading…</li></ul>
+</div>
 
 <div class="card">
   <button id="connectBtn">Connect wallet</button>
@@ -41,13 +67,29 @@
 </div>
 
 <div class="card">
-  <h3 style="margin-top:0">Everyone</h3>
+  <h3 style="margin-top:0">🏆 Leaderboard</h3>
   <div class="stats">
     <div class="stat"><b id="totalUsers">—</b><span>Agent ID holders checked in</span></div>
     <div class="stat"><b id="totalCheckins">—</b><span>total check-ins</span></div>
   </div>
+  <p class="small" id="snapshotNote">Loading leaderboard…</p>
+  <table id="leaderboardTable">
+    <thead><tr><th>#</th><th>Holder</th><th class="num">Streak</th><th class="num">Check-ins</th><th>Last check-in</th><th>Today</th></tr></thead>
+    <tbody id="leaderboardBody"><tr><td colspan="6">Loading…</td></tr></tbody>
+  </table>
+  <p class="small" id="youRowNote"></p>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Everyone</h3>
   <h4>Recent check-ins</h4>
   <ul id="recent"><li>Loading…</li></ul>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">🪪 ENS identity (Sepolia ENSv2)</h3>
+  <p id="ensStatus">Every AgentStreak holder gets a human-readable name under <code>agentstreak.eth</code> on Sepolia — e.g. <code>holder01.agentstreak.eth</code> — resolving to their wallet, so agents can be found, verified and paid by name. Names are being issued for the top holders; the leaderboard shows a name as soon as it is registered.</p>
+  <p class="small">ENSv2 is live on Sepolia (L1). No Namechain. Registration of the parent name and subnames is free testnet work — no real money, no token, no rewards.</p>
 </div>
 
 <div class="card small">
