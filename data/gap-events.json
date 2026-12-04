@@ -1,0 +1,4 @@
+{
+ "events": [],
+ "note": "Superseded 2026-12-04: all 10 rows replaced by real log objects in data/gap-receipt-events.json (receipts fetched for all 10 txs, each verified against its row). Original rows preserved in data/gap-events-2026-12-03.json and in data/oklink-events-2026-12-04.txt."
+}
