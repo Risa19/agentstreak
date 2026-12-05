@@ -2,143 +2,20 @@
   "contract": "0x2993602cb38eC33ff90AFcDdB3110Dd49A5C171B",
   "chainId": 56,
   "deployBlock": 134465464,
-  "headBlock": 137312222,
-  "generatedAtUtc": "2026-12-04T03:57:01Z",
-  "todayDay": 20791,
-  "todayDate": "2026-12-04",
-  "totalUsers": 36,
-  "totalCheckIns": 107,
+  "headBlock": 137504455,
+  "generatedAtUtc": "2026-12-05T04:10:11Z",
+  "todayDay": 20792,
+  "todayDate": "2026-12-05",
+  "totalUsers": 37,
+  "totalCheckIns": 112,
   "reconciled": true,
   "sources": {
     "scan": "eth_getLogs via rpc-bsc.48.club, blocks 135990000-137136051 in 6 pieces (data/recent-part1..6.json); blocks 135980000-135990000 were pruned from that endpoint by scan time and are covered by receipts instead (2 events: 135984408, 135986449)",
     "oklink": "Full 107-event list from OKLink BSC explorer, read-only browser read 2026-12-04 (BscTrace has no Logs view, Routescan does not support BSC, BscScan not used): 25 newest read directly from the Events tab, 82 derived from the complete ordered tx list by verified rules and cross-checked against 30 directly read logs; see data/oklink-events-2026-12-04.txt. The old-range eth_getLogs rescan could NOT run on 2026-12-04: every public BSC RPC refused it (Binance dataseeds -32005, 48.club pruned to latest 250 blocks, publicnode returns wrong empty results for old blocks, BlastAPI 429, 1RPC pruned + 50-block limit, others key-gated/down) \u2014 see goal hidden_files/old-events-rescan-2026-12-04.md.",
     "receipts": "eth_getTransactionReceipt via bsc-dataseed (tx hashes from memory logs; also the 9 OKLink-only txs \u2014 8 one-time holders + the day-20791 tail check-in \u2014 and the 10 gap txs, each fetched log verified against its decoded row: data/oklink-receipt-events.json, data/gap-receipt-events.json)",
-    "reconstructed": "0 \u2014 the 10 gap events reconstructed on 2026-12-03 were replaced 2026-12-04 by real log objects (data/gap-receipt-events.json; original rows in data/gap-events-2026-12-03.json). All 107 events in this snapshot are real on-chain log objects."
+    "reconstructed": "0 \u2014 the 10 gap events reconstructed on 2026-12-03 were replaced 2026-12-04 by real log objects (data/gap-receipt-events.json; original rows in data/gap-events-2026-12-03.json). All 112 events in this snapshot are real on-chain log objects: 107 from the 2026-12-04 snapshot + 5 tail events #108\u2013#112 (blocks 137317079\u2013137480181) fetched from eth_getTransactionReceipt and verified 2026-12-05, appended to data/receipt-events.json."
   },
   "holders": [
-    {
-      "address": "0x596ab19efd12f236a1a5923c3e20873b019971f5",
-      "history": [
-        {
-          "day": 20778,
-          "date": "2026-11-21",
-          "streak": 1,
-          "totalCheckIns": 1,
-          "tx": "0x9f97d72feca5fbce32f9c4ada7a96543870780e99bf4f883f8d5310b12ca1152",
-          "block": 134818520
-        },
-        {
-          "day": 20779,
-          "date": "2026-11-22",
-          "streak": 2,
-          "totalCheckIns": 2,
-          "tx": "0x7b85bb18bc0048ade151cb80728237b97c380b28282bd65eee2e55650ec4476d",
-          "block": 134992492
-        },
-        {
-          "day": 20780,
-          "date": "2026-11-23",
-          "streak": 3,
-          "totalCheckIns": 3,
-          "tx": "0x0b5da8a2b0f52c4d6e63d675d0aacfba697c464f4998486dee2f60fc65c95550",
-          "block": 135175390
-        },
-        {
-          "day": 20781,
-          "date": "2026-11-24",
-          "streak": 4,
-          "totalCheckIns": 4,
-          "tx": "0xf8fd1bae0a46036b8ef9216cc2fe30d1613b4a5803e39f20d3378388cd18bf67",
-          "block": 135433108
-        },
-        {
-          "day": 20782,
-          "date": "2026-11-25",
-          "streak": 5,
-          "totalCheckIns": 5,
-          "tx": "0xcdd1c277e918903c694a4eb4afd144716566f0e27ab4be62e6695e96515b9a38",
-          "block": 135559206
-        },
-        {
-          "day": 20783,
-          "date": "2026-11-26",
-          "streak": 6,
-          "totalCheckIns": 6,
-          "tx": "0xcff20b958e3c9a6fe3f13c73869a2649f5d77d9f820309adfaa2b1957c8a6e4c",
-          "block": 135751328
-        },
-        {
-          "day": 20784,
-          "date": "2026-11-27",
-          "streak": 7,
-          "totalCheckIns": 7,
-          "tx": "0x42d7f0366f46a0b596cb94943c0ba22417a336eabdde670b1ea033f3ec64479f",
-          "block": 135943061
-        },
-        {
-          "day": 20785,
-          "date": "2026-11-28",
-          "streak": 8,
-          "totalCheckIns": 8,
-          "tx": "0xecb61be3e9e447886e4fe854c3d35d1567365e3796261dae9e73002559fa71f1",
-          "block": 136134998
-        },
-        {
-          "day": 20786,
-          "date": "2026-11-29",
-          "streak": 9,
-          "totalCheckIns": 9,
-          "tx": "0x79be91bced3c1c9001c4d620e356e783c44917222745ec90c7ba7265a3096778",
-          "block": 136326873
-        },
-        {
-          "day": 20787,
-          "date": "2026-11-30",
-          "streak": 10,
-          "totalCheckIns": 10,
-          "tx": "0x370694d89adfb4d359630b88f14a4d1a203b918ae9180c8e286f6a9b8916773e",
-          "block": 136519055
-        },
-        {
-          "day": 20788,
-          "date": "2026-12-01",
-          "streak": 11,
-          "totalCheckIns": 11,
-          "tx": "0x7a04709a8933a6acf058fe710544e6b6f7a2a3dd022fb8388c1fc67d3d0f1782",
-          "block": 136710858
-        },
-        {
-          "day": 20789,
-          "date": "2026-12-02",
-          "streak": 12,
-          "totalCheckIns": 12,
-          "tx": "0x3d9c08749e51a2cee9ba4e2ad5db777507c879c2fe487272792c6aa3465054d4",
-          "block": 136902296
-        },
-        {
-          "day": 20790,
-          "date": "2026-12-03",
-          "streak": 13,
-          "totalCheckIns": 13,
-          "tx": "0x146a1cc63f6e5786166160804e651574d599d453de5351c07d5804cde0e52800",
-          "block": 137094220
-        },
-        {
-          "day": 20791,
-          "date": "2026-12-04",
-          "streak": 14,
-          "totalCheckIns": 14,
-          "tx": "0x8c58d72c6fbe3d7bf51225b1ba9522c0240e39dd1faf47a98142d5d3c31fcc72",
-          "block": 137285365
-        }
-      ],
-      "streak": 14,
-      "totalCheckIns": 14,
-      "lastCheckInDay": 20791,
-      "lastCheckInDate": "2026-12-04",
-      "checkedInToday": true,
-      "rank": 1
-    },
     {
       "address": "0x61d49bc21e6e496d75ae6b6cb64772f0cecadce4",
       "history": [
@@ -253,13 +130,160 @@
           "totalCheckIns": 14,
           "tx": "0xc06845f967a4c258a9043c52ac66d1eb710c9fe334f10784d5421c409504c196",
           "block": 137090392
+        },
+        {
+          "day": 20791,
+          "date": "2026-12-04",
+          "streak": 15,
+          "totalCheckIns": 15,
+          "tx": "0xf18a6072bd9ac26dfe09f50e647a0c6cb7c4481199546d6bb8b7c5bbef7064d3",
+          "block": 137326302
+        },
+        {
+          "day": 20792,
+          "date": "2026-12-05",
+          "streak": 16,
+          "totalCheckIns": 16,
+          "tx": "0x18d1723f777f7c3ad348bb525d230a9edbb6cd92055f1922ebe16999b7ba503d",
+          "block": 137480181
         }
       ],
-      "streak": 14,
-      "totalCheckIns": 14,
-      "lastCheckInDay": 20790,
-      "lastCheckInDate": "2026-12-03",
-      "checkedInToday": false,
+      "streak": 16,
+      "totalCheckIns": 16,
+      "lastCheckInDay": 20792,
+      "lastCheckInDate": "2026-12-05",
+      "checkedInToday": true,
+      "rank": 1
+    },
+    {
+      "address": "0x596ab19efd12f236a1a5923c3e20873b019971f5",
+      "history": [
+        {
+          "day": 20778,
+          "date": "2026-11-21",
+          "streak": 1,
+          "totalCheckIns": 1,
+          "tx": "0x9f97d72feca5fbce32f9c4ada7a96543870780e99bf4f883f8d5310b12ca1152",
+          "block": 134818520
+        },
+        {
+          "day": 20779,
+          "date": "2026-11-22",
+          "streak": 2,
+          "totalCheckIns": 2,
+          "tx": "0x7b85bb18bc0048ade151cb80728237b97c380b28282bd65eee2e55650ec4476d",
+          "block": 134992492
+        },
+        {
+          "day": 20780,
+          "date": "2026-11-23",
+          "streak": 3,
+          "totalCheckIns": 3,
+          "tx": "0x0b5da8a2b0f52c4d6e63d675d0aacfba697c464f4998486dee2f60fc65c95550",
+          "block": 135175390
+        },
+        {
+          "day": 20781,
+          "date": "2026-11-24",
+          "streak": 4,
+          "totalCheckIns": 4,
+          "tx": "0xf8fd1bae0a46036b8ef9216cc2fe30d1613b4a5803e39f20d3378388cd18bf67",
+          "block": 135433108
+        },
+        {
+          "day": 20782,
+          "date": "2026-11-25",
+          "streak": 5,
+          "totalCheckIns": 5,
+          "tx": "0xcdd1c277e918903c694a4eb4afd144716566f0e27ab4be62e6695e96515b9a38",
+          "block": 135559206
+        },
+        {
+          "day": 20783,
+          "date": "2026-11-26",
+          "streak": 6,
+          "totalCheckIns": 6,
+          "tx": "0xcff20b958e3c9a6fe3f13c73869a2649f5d77d9f820309adfaa2b1957c8a6e4c",
+          "block": 135751328
+        },
+        {
+          "day": 20784,
+          "date": "2026-11-27",
+          "streak": 7,
+          "totalCheckIns": 7,
+          "tx": "0x42d7f0366f46a0b596cb94943c0ba22417a336eabdde670b1ea033f3ec64479f",
+          "block": 135943061
+        },
+        {
+          "day": 20785,
+          "date": "2026-11-28",
+          "streak": 8,
+          "totalCheckIns": 8,
+          "tx": "0xecb61be3e9e447886e4fe854c3d35d1567365e3796261dae9e73002559fa71f1",
+          "block": 136134998
+        },
+        {
+          "day": 20786,
+          "date": "2026-11-29",
+          "streak": 9,
+          "totalCheckIns": 9,
+          "tx": "0x79be91bced3c1c9001c4d620e356e783c44917222745ec90c7ba7265a3096778",
+          "block": 136326873
+        },
+        {
+          "day": 20787,
+          "date": "2026-11-30",
+          "streak": 10,
+          "totalCheckIns": 10,
+          "tx": "0x370694d89adfb4d359630b88f14a4d1a203b918ae9180c8e286f6a9b8916773e",
+          "block": 136519055
+        },
+        {
+          "day": 20788,
+          "date": "2026-12-01",
+          "streak": 11,
+          "totalCheckIns": 11,
+          "tx": "0x7a04709a8933a6acf058fe710544e6b6f7a2a3dd022fb8388c1fc67d3d0f1782",
+          "block": 136710858
+        },
+        {
+          "day": 20789,
+          "date": "2026-12-02",
+          "streak": 12,
+          "totalCheckIns": 12,
+          "tx": "0x3d9c08749e51a2cee9ba4e2ad5db777507c879c2fe487272792c6aa3465054d4",
+          "block": 136902296
+        },
+        {
+          "day": 20790,
+          "date": "2026-12-03",
+          "streak": 13,
+          "totalCheckIns": 13,
+          "tx": "0x146a1cc63f6e5786166160804e651574d599d453de5351c07d5804cde0e52800",
+          "block": 137094220
+        },
+        {
+          "day": 20791,
+          "date": "2026-12-04",
+          "streak": 14,
+          "totalCheckIns": 14,
+          "tx": "0x8c58d72c6fbe3d7bf51225b1ba9522c0240e39dd1faf47a98142d5d3c31fcc72",
+          "block": 137285365
+        },
+        {
+          "day": 20792,
+          "date": "2026-12-05",
+          "streak": 15,
+          "totalCheckIns": 15,
+          "tx": "0x58f6591120af400f02bcaaaeed85113d38689d4e10c297b20493281b679fb4bc",
+          "block": 137475209
+        }
+      ],
+      "streak": 15,
+      "totalCheckIns": 15,
+      "lastCheckInDay": 20792,
+      "lastCheckInDate": "2026-12-05",
+      "checkedInToday": true,
       "rank": 2
     },
     {
@@ -611,41 +635,6 @@
       "rank": 6
     },
     {
-      "address": "0xaa86adb0e56bf643847aa5162122bd5f5fd14a3b",
-      "history": [
-        {
-          "day": 20778,
-          "date": "2026-11-21",
-          "streak": 1,
-          "totalCheckIns": 1,
-          "tx": "0x63efeac9345ca127cf1753b8f109097ee4e021888c62afe65f002f7d46052740",
-          "block": 134857741
-        },
-        {
-          "day": 20779,
-          "date": "2026-11-22",
-          "streak": 2,
-          "totalCheckIns": 2,
-          "tx": "0x97bd036879a5a640208ab2935ca89141be5585346b53a70b5bb77cca88cf61e8",
-          "block": 135021950
-        },
-        {
-          "day": 20780,
-          "date": "2026-11-23",
-          "streak": 3,
-          "totalCheckIns": 3,
-          "tx": "0x8e0cc50937c3010d823253c57ef36b0c17a691e933fcfdbc5fc04de078620d9c",
-          "block": 135189773
-        }
-      ],
-      "streak": 3,
-      "totalCheckIns": 3,
-      "lastCheckInDay": 20780,
-      "lastCheckInDate": "2026-11-23",
-      "checkedInToday": false,
-      "rank": 7
-    },
-    {
       "address": "0x8c9d96418f458ed1b58fc186c58223bbc766e4a5",
       "history": [
         {
@@ -679,12 +668,55 @@
           "totalCheckIns": 4,
           "tx": "0xff218653182e9de0514651d71aee29553f497db725109880655ac7d083e4b50e",
           "block": 137108350
+        },
+        {
+          "day": 20791,
+          "date": "2026-12-04",
+          "streak": 3,
+          "totalCheckIns": 5,
+          "tx": "0xcd38a62509176133735f6a10481ed43a980a7489f2b5b6d8133ca3f04874f9af",
+          "block": 137317079
         }
       ],
-      "streak": 2,
-      "totalCheckIns": 4,
-      "lastCheckInDay": 20790,
-      "lastCheckInDate": "2026-12-03",
+      "streak": 3,
+      "totalCheckIns": 5,
+      "lastCheckInDay": 20791,
+      "lastCheckInDate": "2026-12-04",
+      "checkedInToday": false,
+      "rank": 7
+    },
+    {
+      "address": "0xaa86adb0e56bf643847aa5162122bd5f5fd14a3b",
+      "history": [
+        {
+          "day": 20778,
+          "date": "2026-11-21",
+          "streak": 1,
+          "totalCheckIns": 1,
+          "tx": "0x63efeac9345ca127cf1753b8f109097ee4e021888c62afe65f002f7d46052740",
+          "block": 134857741
+        },
+        {
+          "day": 20779,
+          "date": "2026-11-22",
+          "streak": 2,
+          "totalCheckIns": 2,
+          "tx": "0x97bd036879a5a640208ab2935ca89141be5585346b53a70b5bb77cca88cf61e8",
+          "block": 135021950
+        },
+        {
+          "day": 20780,
+          "date": "2026-11-23",
+          "streak": 3,
+          "totalCheckIns": 3,
+          "tx": "0x8e0cc50937c3010d823253c57ef36b0c17a691e933fcfdbc5fc04de078620d9c",
+          "block": 135189773
+        }
+      ],
+      "streak": 3,
+      "totalCheckIns": 3,
+      "lastCheckInDay": 20780,
+      "lastCheckInDate": "2026-11-23",
       "checkedInToday": false,
       "rank": 8
     },
@@ -965,6 +997,25 @@
       "rank": 20
     },
     {
+      "address": "0x576f5d01f32ad6aa68c9fecd86e12cac3c437fa5",
+      "history": [
+        {
+          "day": 20792,
+          "date": "2026-12-05",
+          "streak": 1,
+          "totalCheckIns": 1,
+          "tx": "0xdf3aa78badec19814203877bd197b4f577a2b3dcc2c988114eaa7fd6ad1fefda",
+          "block": 137476793
+        }
+      ],
+      "streak": 1,
+      "totalCheckIns": 1,
+      "lastCheckInDay": 20792,
+      "lastCheckInDate": "2026-12-05",
+      "checkedInToday": true,
+      "rank": 21
+    },
+    {
       "address": "0x5813d7d0bd1f16aea5c98491cc9d33a9915a7b1f",
       "history": [
         {
@@ -981,7 +1032,7 @@
       "lastCheckInDay": 20777,
       "lastCheckInDate": "2026-11-20",
       "checkedInToday": false,
-      "rank": 21
+      "rank": 22
     },
     {
       "address": "0x5f2427735573171e1e8608233fd110cead7fbc6c",
@@ -1000,7 +1051,7 @@
       "lastCheckInDay": 20787,
       "lastCheckInDate": "2026-11-30",
       "checkedInToday": false,
-      "rank": 22
+      "rank": 23
     },
     {
       "address": "0x69cc81135051a5a2d76ee90598fd4e98a7832284",
@@ -1019,7 +1070,7 @@
       "lastCheckInDay": 20777,
       "lastCheckInDate": "2026-11-20",
       "checkedInToday": false,
-      "rank": 23
+      "rank": 24
     },
     {
       "address": "0x6c6ac8ffd105f74a154a000bda1a0cbbed2034de",
@@ -1038,7 +1089,7 @@
       "lastCheckInDay": 20777,
       "lastCheckInDate": "2026-11-20",
       "checkedInToday": false,
-      "rank": 24
+      "rank": 25
     },
     {
       "address": "0x80b2232235eb684ac023787096e7461fcb783311",
@@ -1057,7 +1108,7 @@
       "lastCheckInDay": 20787,
       "lastCheckInDate": "2026-11-30",
       "checkedInToday": false,
-      "rank": 25
+      "rank": 26
     },
     {
       "address": "0x85e912a1dae8c925b31d7467a189d5ba2862508e",
@@ -1076,7 +1127,7 @@
       "lastCheckInDay": 20778,
       "lastCheckInDate": "2026-11-21",
       "checkedInToday": false,
-      "rank": 26
+      "rank": 27
     },
     {
       "address": "0x89d67677cdf415cafaff521c905b45418f563308",
@@ -1095,7 +1146,7 @@
       "lastCheckInDay": 20778,
       "lastCheckInDate": "2026-11-21",
       "checkedInToday": false,
-      "rank": 27
+      "rank": 28
     },
     {
       "address": "0x977c76916db01f935f81699e01a741f16e977975",
@@ -1114,7 +1165,7 @@
       "lastCheckInDay": 20778,
       "lastCheckInDate": "2026-11-21",
       "checkedInToday": false,
-      "rank": 28
+      "rank": 29
     },
     {
       "address": "0x98af1d861ecf3711d2e2b5e16f64602888859e68",
@@ -1133,7 +1184,7 @@
       "lastCheckInDay": 20778,
       "lastCheckInDate": "2026-11-21",
       "checkedInToday": false,
-      "rank": 29
+      "rank": 30
     },
     {
       "address": "0xa1529e5411e011127eaa42a547bce5f841274962",
@@ -1152,7 +1203,7 @@
       "lastCheckInDay": 20787,
       "lastCheckInDate": "2026-11-30",
       "checkedInToday": false,
-      "rank": 30
+      "rank": 31
     },
     {
       "address": "0xa4ac0337346015a5fe0ac83afa83f0cefc278652",
@@ -1171,7 +1222,7 @@
       "lastCheckInDay": 20787,
       "lastCheckInDate": "2026-11-30",
       "checkedInToday": false,
-      "rank": 31
+      "rank": 32
     },
     {
       "address": "0xb1d04e1a48e5e1efded86d8eadd055ed149794b2",
@@ -1190,7 +1241,7 @@
       "lastCheckInDay": 20787,
       "lastCheckInDate": "2026-11-30",
       "checkedInToday": false,
-      "rank": 32
+      "rank": 33
     },
     {
       "address": "0xbf95bb6cf94d7cac51de6c5f14e6fe30d5aa7910",
@@ -1209,7 +1260,7 @@
       "lastCheckInDay": 20776,
       "lastCheckInDate": "2026-11-19",
       "checkedInToday": false,
-      "rank": 33
+      "rank": 34
     },
     {
       "address": "0xc22883289b838c01711bf7342156dfafd83e2281",
@@ -1228,7 +1279,7 @@
       "lastCheckInDay": 20778,
       "lastCheckInDate": "2026-11-21",
       "checkedInToday": false,
-      "rank": 34
+      "rank": 35
     },
     {
       "address": "0xc5bc6ba3db7998b969d3b98e7b1121dfd8be10bd",
@@ -1247,7 +1298,7 @@
       "lastCheckInDay": 20787,
       "lastCheckInDate": "2026-11-30",
       "checkedInToday": false,
-      "rank": 35
+      "rank": 36
     },
     {
       "address": "0xede0550bff7bff5e66358b2a6c929c11d5e3d4f6",
@@ -1266,7 +1317,7 @@
       "lastCheckInDay": 20787,
       "lastCheckInDate": "2026-11-30",
       "checkedInToday": false,
-      "rank": 36
+      "rank": 37
     }
   ]
 }
