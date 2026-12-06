@@ -1,7 +1,7 @@
 {
   "contract": "0x2993602cb38eC33ff90AFcDdB3110Dd49A5C171B",
-  "source": "eth_getTransactionReceipt via bsc-dataseed; 5 tail events 2026-12-05 (#108-#112) appended, each verified vs expected holder/total/streak/block",
-  "generatedAtUtc": "2026-12-05T04:08:55Z",
+  "source": "eth_getTransactionReceipt via bsc-dataseed; 4 tail events 2026-12-06 (#113-#116) appended, each verified vs expected holder/total/streak/day/block",
+  "generatedAtUtc": "2026-12-06T02:08:22Z",
   "events": [
     {
       "address": "0x2993602cb38ec33ff90afcddb3110dd49a5c171b",
@@ -1473,6 +1473,70 @@
       "blockHash": "0x75ddc429449fa1b82fe758ff8ca1c6d36266e428122c6a498234b6c4901964cb",
       "blockTimestamp": "0x6b1363ae",
       "logIndex": "0x162",
+      "removed": false
+    },
+    {
+      "address": "0x2993602cb38ec33ff90afcddb3110dd49a5c171b",
+      "topics": [
+        "0x7e4c1be4a7f9736334ae1a21a54b75fe0b8ac49d1c72b89a21ec4802d4f6fabb",
+        "0x0000000000000000000000008c9d96418f458ed1b58fc186c58223bbc766e4a5",
+        "0x0000000000000000000000000000000000000000000000000000000000005138"
+      ],
+      "data": "0x00000000000000000000000000000000000000000000000000000000000000040000000000000000000000000000000000000000000000000000000000000006",
+      "blockNumber": "0x8324eae",
+      "transactionHash": "0x15d77b0181f1ed0a8fe578abd02efb9c42146a11f3867db827808bf9047293b7",
+      "transactionIndex": "0x25",
+      "blockHash": "0x558dca004e101d8355b76570c1687cd1f9ef5312054d488d953bd16a7a61a7eb",
+      "blockTimestamp": "0x6b13a056",
+      "logIndex": "0x24f",
+      "removed": false
+    },
+    {
+      "address": "0x2993602cb38ec33ff90afcddb3110dd49a5c171b",
+      "topics": [
+        "0x7e4c1be4a7f9736334ae1a21a54b75fe0b8ac49d1c72b89a21ec4802d4f6fabb",
+        "0x000000000000000000000000596ab19efd12f236a1a5923c3e20873b019971f5",
+        "0x0000000000000000000000000000000000000000000000000000000000005139"
+      ],
+      "data": "0x00000000000000000000000000000000000000000000000000000000000000100000000000000000000000000000000000000000000000000000000000000010",
+      "blockNumber": "0x834a2af",
+      "transactionHash": "0xb0edacd3a13575cef554f122589d661df23bfe54f1ba0f89166851c1b42c1aac",
+      "transactionIndex": "0x55",
+      "blockHash": "0x585d09f9e9b2580de64a54daccfd66c7bdae3ccc1da3c3d2c394ab3767d08e93",
+      "blockTimestamp": "0x6b14acad",
+      "logIndex": "0x225",
+      "removed": false
+    },
+    {
+      "address": "0x2993602cb38ec33ff90afcddb3110dd49a5c171b",
+      "topics": [
+        "0x7e4c1be4a7f9736334ae1a21a54b75fe0b8ac49d1c72b89a21ec4802d4f6fabb",
+        "0x000000000000000000000000576f5d01f32ad6aa68c9fecd86e12cac3c437fa5",
+        "0x0000000000000000000000000000000000000000000000000000000000005139"
+      ],
+      "data": "0x00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000002",
+      "blockNumber": "0x834a982",
+      "transactionHash": "0x8736273f474d64153f95cea64df85a7dfb6af7f4518c39802f0995e17bd0d9c3",
+      "transactionIndex": "0x2d",
+      "blockHash": "0xdfbeb7ecaab88fd7932ca2d4a19d4be07fc6ea8efe22e040d0b0732dcbe85ee1",
+      "blockTimestamp": "0x6b14afbf",
+      "logIndex": "0x107",
+      "removed": false
+    },
+    {
+      "address": "0x2993602cb38ec33ff90afcddb3110dd49a5c171b",
+      "topics": [
+        "0x7e4c1be4a7f9736334ae1a21a54b75fe0b8ac49d1c72b89a21ec4802d4f6fabb",
+        "0x00000000000000000000000061d49bc21e6e496d75ae6b6cb64772f0cecadce4",
+        "0x0000000000000000000000000000000000000000000000000000000000005139"
+      ],
+      "data": "0x00000000000000000000000000000000000000000000000000000000000000110000000000000000000000000000000000000000000000000000000000000011",
+      "blockNumber": "0x834ba87",
+      "transactionHash": "0x7e871d7d2bce4dc7024a4e8135ec1a4155ce4158781ccde3508e3bc273b940a1",
+      "transactionIndex": "0x2a",
+      "blockHash": "0x2ec2fab4f446d2acf5ccc83dc8ea86756377c38007b7f3caacc94671276d0656",
+      "blockTimestamp": "0x6b14b768",
+      "logIndex": "0xf1",
       "removed": false
     }
   ]
